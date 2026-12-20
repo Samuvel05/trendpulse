@@ -58,3 +58,5 @@ Counts: Steady Performer 32,490, Viral Hit 8,864, Low Engagement 3,480, Divisive
 - The repeated "convert a field, check for `None`, count the failure" block is one function,
   `convert_field`.
 - The explanations of every Task are in the Markdown cells of the notebook.
+
+Author: Samuvel A
