@@ -54,3 +54,5 @@ in US and 0.95 million in IN), but the medians are similar, so this gap comes fr
 videos. What separates videos that stay on the list from those that vanish was not analysed, because
 the retention analysis was not attempted. Limitation: the data only contains videos that did trend, and
 it is synthetic.
+
+Author: Samuvel A
